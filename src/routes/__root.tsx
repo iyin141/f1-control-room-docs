@@ -113,6 +113,12 @@ function RootShell({ children }: { children: ReactNode }) {
         <HeadContent />
       </head>
       <body>
+        <div
+          role="status"
+          style={{ background: "#3b2a05", color: "#fcd34d", borderBottom: "1px solid #92400e", padding: "8px 16px", textAlign: "center", fontSize: "14px" }}
+        >
+          <strong>Notice:</strong> This project and its API documentation are being updated. F1 has changed how its data is authorized, so some races, telemetry and 3D-replay data may be missing or out of date, and some endpoints may change, until we finish adapting. Thank you for your patience.
+        </div>
         {children}
         <Scripts />
       </body>
