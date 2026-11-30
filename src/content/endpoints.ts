@@ -1,4 +1,5 @@
 import type { EndpointsSection } from "./types";
+import { V2_EXAMPLES } from "./v2Examples";
 
 export const ENDPOINT_SECTIONS: EndpointsSection[] = [
   {
@@ -315,6 +316,11 @@ export const ENDPOINT_SECTIONS: EndpointsSection[] = [
           { name: "year", type: "integer", required: true, description: "Season year." },
           { name: "round_number", type: "integer", required: true, description: "Round number." },
         ],
+        queryParams: [
+          { name: "include", type: "string", required: true, description: "Comma-separated: weather,pit_stops,incidents,positions,drs,track_status." },
+          { name: "session", type: "string", required: false, description: "R (default), Q, FP1, FP2, FP3." },
+          { name: "driver", type: "string", required: false, description: "Optional 3-letter driver filter." },
+        ],
       },
       {
         method: "GET",
@@ -374,6 +380,175 @@ export const ENDPOINT_SECTIONS: EndpointsSection[] = [
         pathParams: [
           { name: "year", type: "integer", required: true, description: "Season year." },
           { name: "round_number", type: "integer", required: true, description: "Round number." },
+        ],
+      },
+    ],
+  },
+  {
+    id: "track-analysis",
+    label: "Track analysis",
+    kind: "endpoints",
+    breadcrumb: ["Docs", "Endpoints", "Track analysis"],
+    title: "Track analysis — map, mini-sectors, delta",
+    description:
+      "Circuit geometry and driver comparisons on it. These routes never block: a first request may answer 202 with a task_key while the geometry is built (retry shortly); a recent build failure answers 503 with Retry-After.",
+    endpoints: [
+      {
+        method: "GET",
+        path: "/api/analysis/races/{year}/{round_number}/track-map/",
+        description: "Track outline, corners, mini-sector boundaries and DRS zones.",
+        exampleResponse: V2_EXAMPLES["trackmap.trackMap"],
+        pathParams: [
+          { name: "year", type: "integer", required: true, description: "Season year." },
+          { name: "round_number", type: "integer", required: true, description: "Round number." },
+        ],
+        queryParams: [
+          { name: "scheme", type: "string", required: false, description: "distance (25 equal segments, default) or corners (one segment per corner)." },
+        ],
+      },
+      {
+        method: "GET",
+        path: "/api/analysis/races/{year}/{round_number}/mini-sectors/",
+        description: "Who was fastest in each mini-sector.",
+        exampleResponse: V2_EXAMPLES["trackmap.miniSectors"],
+        pathParams: [
+          { name: "year", type: "integer", required: true, description: "Season year." },
+          { name: "round_number", type: "integer", required: true, description: "Round number." },
+        ],
+        queryParams: [
+          { name: "drivers", type: "string", required: true, description: "Comma-separated 3-letter codes, e.g. VER,NOR (max 20)." },
+          { name: "lap", type: "string", required: false, description: "'fastest' (default) or a lap number." },
+          { name: "scheme", type: "string", required: false, description: "distance (25 equal segments, default) or corners (one segment per corner)." },
+          { name: "session", type: "string", required: false, description: "R (default), Q, S, SQ, FP1, FP2, FP3." },
+        ],
+      },
+      {
+        method: "GET",
+        path: "/api/analysis/races/{year}/{round_number}/telemetry/delta/",
+        description: "Time gap between two drivers along the lap, by distance.",
+        exampleResponse: V2_EXAMPLES["trackmap.delta"],
+        pathParams: [
+          { name: "year", type: "integer", required: true, description: "Season year." },
+          { name: "round_number", type: "integer", required: true, description: "Round number." },
+        ],
+        queryParams: [
+          { name: "ref", type: "string", required: true, description: "Reference driver code." },
+          { name: "cmp", type: "string", required: true, description: "Compared driver code." },
+          { name: "lap", type: "string", required: false, description: "'fastest' (default) or a lap number." },
+          { name: "session", type: "string", required: false, description: "R (default), Q, S, SQ, FP1, FP2, FP3." },
+        ],
+      },
+    ],
+  },
+  {
+    id: "chaos",
+    label: "Chaos",
+    kind: "endpoints",
+    breadcrumb: ["Docs", "Endpoints", "Chaos"],
+    title: "Chaos Point — race unpredictability",
+    description:
+      "Probabilities of safety cars, retirements and pit-stop trouble per race, driver and lap window, from a calibrated model (the response names the model). The first request for a race may answer 202 while predictions are built.",
+    endpoints: [
+      {
+        method: "GET",
+        path: "/api/chaos/races/{year}/{round_number}/",
+        description: "Chaos Index and per-target probabilities for a race.",
+        exampleResponse: V2_EXAMPLES["chaos.race"],
+        pathParams: [
+          { name: "year", type: "integer", required: true, description: "Season year." },
+          { name: "round_number", type: "integer", required: true, description: "Round number." },
+        ],
+        queryParams: [
+          { name: "model", type: "string", required: false, description: "auto (default: calibrated Kumo model if present, else the baseline; the response says which)." },
+        ],
+      },
+      {
+        method: "GET",
+        path: "/api/chaos/races/{year}/{round_number}/drivers/",
+        description: "Per-driver retirement and pit-stop risks.",
+        exampleResponse: V2_EXAMPLES["chaos.drivers"],
+        pathParams: [
+          { name: "year", type: "integer", required: true, description: "Season year." },
+          { name: "round_number", type: "integer", required: true, description: "Round number." },
+        ],
+        queryParams: [
+          { name: "model", type: "string", required: false, description: "auto (default: calibrated Kumo model if present, else the baseline; the response says which)." },
+        ],
+      },
+      {
+        method: "GET",
+        path: "/api/chaos/races/{year}/{round_number}/laps/",
+        description: "Lap-window heat strip for one target.",
+        exampleResponse: V2_EXAMPLES["chaos.laps"],
+        pathParams: [
+          { name: "year", type: "integer", required: true, description: "Season year." },
+          { name: "round_number", type: "integer", required: true, description: "Round number." },
+        ],
+        queryParams: [
+          { name: "model", type: "string", required: false, description: "auto (default: calibrated Kumo model if present, else the baseline; the response says which)." },
+          { name: "target", type: "string", required: false, description: "sc_vsc_red (default), dnf_mechanical, dnf_incident, slow_stop, unlucky_stop." },
+        ],
+      },
+      {
+        method: "GET",
+        path: "/api/chaos/circuits/",
+        description: "Known circuits and their slugs.",
+        exampleResponse: V2_EXAMPLES["chaos.circuits"],
+      },
+      {
+        method: "GET",
+        path: "/api/chaos/circuits/summary/",
+        description: "History rates of every circuit in one response.",
+        exampleResponse: V2_EXAMPLES["chaos.circuitsSummary"],
+      },
+      {
+        method: "GET",
+        path: "/api/chaos/circuits/{circuit}/history/",
+        description: "Neutralisation and retirement history of one circuit.",
+        exampleResponse: V2_EXAMPLES["chaos.circuitHistory"],
+        pathParams: [
+          { name: "circuit", type: "string", required: true, description: "Circuit slug from /api/chaos/circuits/ (e.g. jeddah)." },
+        ],
+      },
+      {
+        method: "GET",
+        path: "/api/chaos/drivers/{code}/profile/",
+        description: "A driver's retirement and pit-stop tendencies.",
+        exampleResponse: V2_EXAMPLES["chaos.driverProfile"],
+        pathParams: [
+          { name: "code", type: "string", required: true, description: "3-letter driver code." },
+        ],
+      },
+      {
+        method: "GET",
+        path: "/api/chaos/model/",
+        description: "Current model runs, backtest metrics and calibration bins.",
+        exampleResponse: V2_EXAMPLES["chaos.model"],
+      },
+    ],
+  },
+  {
+    id: "stewards",
+    label: "Stewards assistant",
+    kind: "endpoints",
+    breadcrumb: ["Docs", "Endpoints", "Stewards assistant"],
+    title: "Stewards assistant — rules Q&A",
+    description:
+      "Answers questions from FIA regulations, stewards decisions and race data only, with citations (document, page, article, source URL, a quote of at most 300 characters). With no evidence the answer is Evidence not found. Costs 10 request units.",
+    endpoints: [
+      {
+        method: "POST",
+        path: "/api/assistant/ask/",
+        description: "Ask a question. Body JSON: {question (3-1000 chars), year? (2018-2030), round? (1-30)}. Answers as Server-Sent Events: status (queued, solving, searching, composing), token (text), citations, then done or error.",
+        exampleResponse: V2_EXAMPLES["stewards.ask"],
+      },
+      {
+        method: "GET",
+        path: "/api/assistant/ask/{task_key}/events",
+        description: "Reconnect to a question's event stream; replays from the start for 15 minutes.",
+        exampleResponse: V2_EXAMPLES["stewards.ask"],
+        pathParams: [
+          { name: "task_key", type: "string", required: true, description: "task_key from the done event or the 202 response." },
         ],
       },
     ],

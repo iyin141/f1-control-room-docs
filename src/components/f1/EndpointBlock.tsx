@@ -93,7 +93,8 @@ export function EndpointBlock({
       )}
 
       <div className="mt-8">
-        <InlineTryIt endpoint={endpoint} />
+        {/* The proxy only forwards GET, and the assistant streams SSE, so its routes have no inline runner. */}
+        {endpoint.method === "GET" && !endpoint.path.startsWith("/api/assistant/") && <InlineTryIt endpoint={endpoint} />}
       </div>
 
       <div className="mt-6 text-right">
