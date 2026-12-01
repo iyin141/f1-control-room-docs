@@ -87,7 +87,11 @@ export function EndpointBlock({
             <button className="absolute top-3 right-4 text-[11px] font-mono text-white/25 hover:text-white/50 transition-colors">
               copy
             </button>
-            <JsonRenderer data={typeof example === 'string' ? JSON.parse(example) : example} />
+            {(() => {
+              if (typeof example !== "string") return <JsonRenderer data={example} />;
+              try { return <JsonRenderer data={JSON.parse(example)} />; }
+              catch { return <pre className="font-mono text-[12px] text-white/70 whitespace-pre-wrap">{example}</pre>; } // SSE stream, not JSON
+            })()}
           </div>
         </>
       )}
