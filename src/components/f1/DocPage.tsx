@@ -244,7 +244,7 @@ export function DocPage({ id, onSelect }: { id: string; onSelect: (id: string) =
               </div>
             </button>
 
-            <button type="button" onClick={() => onSelect('telemetry')} className="group block w-full text-left border border-white/[0.06] rounded-[6px] p-4 bg-[#111118] hover:bg-[#16161E] transition-colors duration-100 cursor-pointer">
+            <button type="button" onClick={() => onSelect('analysis')} className="group block w-full text-left border border-white/[0.06] rounded-[6px] p-4 bg-[#111118] hover:bg-[#16161E] transition-colors duration-100 cursor-pointer">
               <div className="flex items-center justify-between">
                 <div>
                   <h4 className="font-sans text-[13px] text-white font-medium">Explore telemetry data</h4>
