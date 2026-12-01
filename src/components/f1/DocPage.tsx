@@ -47,9 +47,11 @@ export function DocPage({ id, onSelect }: { id: string; onSelect: (id: string) =
             Introduction
           </h1>
           <p className="font-sans text-[13px] text-white/60 leading-relaxed max-w-[520px]">
-            The F1 Control Room API provides structured access to Formula 1 race data
-            from 1950 to present — results, standings, telemetry, lap analysis,
-            tyre strategy, and session data behind a single REST interface.
+            The F1 Control Room API gives structured access to Formula 1 data from 1950 to the
+            latest race: schedules, results, standings, lap and tyre analysis, telemetry, track maps,
+            full-session replays, a race chaos score, and a stewards assistant that answers questions
+            about the FIA regulations with cited sources. It is the same API that powers the
+            F1 Control Room app.
           </p>
           <div className="mt-[32px] border-b border-white/[0.06]"></div>
         </div>
@@ -77,9 +79,10 @@ export function DocPage({ id, onSelect }: { id: string; onSelect: (id: string) =
                 <div className="font-mono text-[13px] text-white font-medium">2018 — Present</div>
               </div>
               <p className="font-sans text-[12px] text-white/55 leading-relaxed mt-1.5">
-                Lap-by-lap telemetry, sector times, tyre strategy, pace
-                analysis, and session data. Powered by the F1 Live Timing
-                feed — archived from the 2018 season onwards.
+                Lap-by-lap telemetry, sector times, tyre strategy, pace,
+                track maps, weather, incidents and chaos scores. From FastF1, with
+                TracingInsights archives filling sessions FastF1 cannot load. The current
+                season refreshes every hour.
               </p>
             </div>
           </div>
@@ -170,83 +173,58 @@ export function DocPage({ id, onSelect }: { id: string; onSelect: (id: string) =
           </div>
         </div>
 
-        {/* Section 5 & 6 — Endpoint Categories */}
+        {/* Endpoint groups */}
         <div className="mb-[48px]">
           <div className="font-mono text-[10px] tracking-[0.15em] uppercase text-white/30 mb-3">
             ENDPOINTS
           </div>
           <p className="font-sans text-[13px] text-white/60 mb-4">
-            The API is organized into six groups.
+            The API is organized into 9 groups. Select one to see its endpoints, parameters and examples.
           </p>
 
-          <div className="w-full">
+          <div className="w-full flex flex-col">
             <div className="flex pb-2 border-b border-white/[0.08]">
-              <div className="w-48 font-mono text-[10px] text-white/25 tracking-[0.10em] uppercase">GROUP</div>
+              <div className="w-56 shrink-0 font-mono text-[10px] text-white/25 tracking-[0.10em] uppercase">GROUP</div>
               <div className="flex-1 font-mono text-[10px] text-white/25 tracking-[0.10em] uppercase">DESCRIPTION</div>
-              <div className="w-20 font-mono text-[10px] text-white/25 tracking-[0.10em] uppercase text-right">TYPE</div>
             </div>
-
-            <div className="flex py-3 border-b border-white/[0.05] items-start">
-              <div className="w-48 font-mono text-[12px] text-white">/api/races/</div>
-              <div className="flex-1 font-sans text-[12px] text-white/55">Season schedules, race results, qualifying, practice</div>
-              <div className="w-20 text-right">
-
-              </div>
-            </div>
-
-            <div className="flex py-3 border-b border-white/[0.05] items-start">
-              <div className="w-48 font-mono text-[12px] text-white">/api/drivers/</div>
-              <div className="flex-1 font-sans text-[12px] text-white/55">Driver standings, career history, season breakdown</div>
-              <div className="w-20 text-right">
-
-              </div>
-            </div>
-
-            <div className="flex py-3 border-b border-white/[0.05] items-start">
-              <div className="w-48 font-mono text-[12px] text-white">/api/constructors/</div>
+            <button type="button" onClick={() => onSelect("races")} className="flex py-3 border-b border-white/[0.05] items-start hover:bg-white/[0.03] cursor-pointer text-left w-full">
+              <div className="w-56 shrink-0 font-mono text-[12px] text-white">/api/races/</div>
+              <div className="flex-1 font-sans text-[12px] text-white/55">Season schedules, race details, results, qualifying, sprint, practice</div>
+            </button>
+            <button type="button" onClick={() => onSelect("drivers")} className="flex py-3 border-b border-white/[0.05] items-start hover:bg-white/[0.03] cursor-pointer text-left w-full">
+              <div className="w-56 shrink-0 font-mono text-[12px] text-white">/api/drivers/</div>
+              <div className="flex-1 font-sans text-[12px] text-white/55">Driver standings, career history, season breakdown, search</div>
+            </button>
+            <button type="button" onClick={() => onSelect("constructors")} className="flex py-3 border-b border-white/[0.05] items-start hover:bg-white/[0.03] cursor-pointer text-left w-full">
+              <div className="w-56 shrink-0 font-mono text-[12px] text-white">/api/constructors/</div>
               <div className="flex-1 font-sans text-[12px] text-white/55">Constructor standings</div>
-              <div className="w-20 text-right">
-
-              </div>
-            </div>
-
-            <div className="flex py-3 border-b border-white/[0.05] items-start">
-              <div className="w-48 font-mono text-[12px] text-white">/api/analysis/</div>
-              <div className="flex-1 font-sans text-[12px] text-white/55">Laps, pace, stints, tyre strategy, sector analysis</div>
-              <div className="w-20 text-right">
-
-              </div>
-            </div>
-
-            <div className="flex py-3 border-b border-white/[0.05] items-start">
-              <div className="w-48 font-mono text-[12px] text-white">/api/telemetry/</div>
-              <div className="flex-1 font-sans text-[12px] text-white/55">Single-driver and overlay telemetry channels</div>
-              <div className="w-20 text-right">
-
-              </div>
-            </div>
-
-            <div className="flex py-3 border-b border-white/[0.05] items-start">
-              <div className="w-48 font-mono text-[12px] text-white">/api/unified/</div>
-              <div className="flex-1 font-sans text-[12px] text-white/55">Multi-dataset session payloads — positions, weather, pit stops</div>
-              <div className="w-20 text-right">
-
-              </div>
-            </div>
-
+            </button>
+            <button type="button" onClick={() => onSelect("analysis")} className="flex py-3 border-b border-white/[0.05] items-start hover:bg-white/[0.03] cursor-pointer text-left w-full">
+              <div className="w-56 shrink-0 font-mono text-[12px] text-white">/api/analysis/</div>
+              <div className="flex-1 font-sans text-[12px] text-white/55">Laps, stints, pace, tyre strategy, sectors, telemetry and overlays</div>
+            </button>
+            <button type="button" onClick={() => onSelect("track-analysis")} className="flex py-3 border-b border-white/[0.05] items-start hover:bg-white/[0.03] cursor-pointer text-left w-full">
+              <div className="w-56 shrink-0 font-mono text-[12px] text-white">/api/analysis/…/track-map/</div>
+              <div className="flex-1 font-sans text-[12px] text-white/55">Track map, mini-sectors, lap delta between two drivers</div>
+            </button>
+            <button type="button" onClick={() => onSelect("unified")} className="flex py-3 border-b border-white/[0.05] items-start hover:bg-white/[0.03] cursor-pointer text-left w-full">
+              <div className="w-56 shrink-0 font-mono text-[12px] text-white">/api/unified/</div>
+              <div className="flex-1 font-sans text-[12px] text-white/55">Full session in one call, weather, pit stops, incidents, positions, DRS, track status</div>
+            </button>
+            <button type="button" onClick={() => onSelect("chaos")} className="flex py-3 border-b border-white/[0.05] items-start hover:bg-white/[0.03] cursor-pointer text-left w-full">
+              <div className="w-56 shrink-0 font-mono text-[12px] text-white">/api/chaos/</div>
+              <div className="flex-1 font-sans text-[12px] text-white/55">Chaos score per race, driver and lap; circuit history; driver profiles; the model</div>
+            </button>
+            <button type="button" onClick={() => onSelect("stewards")} className="flex py-3 border-b border-white/[0.05] items-start hover:bg-white/[0.03] cursor-pointer text-left w-full">
+              <div className="w-56 shrink-0 font-mono text-[12px] text-white">/api/assistant/</div>
+              <div className="flex-1 font-sans text-[12px] text-white/55">Stewards assistant: ask a regulations question, stream the cited answer</div>
+            </button>
             <div className="flex py-3 items-start">
-              <div className="w-48 font-mono text-[12px] text-white">/api/auth/</div>
-              <div className="flex-1 font-sans text-[12px] text-white/55">API key registration and quota management</div>
-              <div className="w-20 text-right">
-
-              </div>
+              <div className="w-56 shrink-0 font-mono text-[12px] text-white">/api/auth/</div>
+              <div className="flex-1 font-sans text-[12px] text-white/55">API key registration and key details</div>
             </div>
           </div>
-
-
         </div>
-
-
 
         {/* Section 8 — Next Steps */}
         <div className="mb-[48px]">
@@ -275,6 +253,36 @@ export function DocPage({ id, onSelect }: { id: string; onSelect: (id: string) =
                 <div className="text-white/25 group-hover:text-white/60 transition-colors ml-4 flex-shrink-0">→</div>
               </div>
             </button>
+
+            <button type="button" onClick={() => onSelect('chaos')} className="group block w-full text-left border border-white/[0.06] rounded-[6px] p-4 bg-[#111118] hover:bg-[#16161E] transition-colors duration-100 cursor-pointer">
+              <div className="flex items-center justify-between">
+                <div>
+                  <h4 className="font-sans text-[13px] text-white font-medium">Score a race's chaos</h4>
+                  <p className="font-sans text-[12px] text-white/45 mt-1">Chaos scores per race, driver and lap, circuit history, and the model behind them.</p>
+                </div>
+                <div className="text-white/25 group-hover:text-white/60 transition-colors ml-4 flex-shrink-0">→</div>
+              </div>
+            </button>
+
+            <button type="button" onClick={() => onSelect('stewards')} className="group block w-full text-left border border-white/[0.06] rounded-[6px] p-4 bg-[#111118] hover:bg-[#16161E] transition-colors duration-100 cursor-pointer">
+              <div className="flex items-center justify-between">
+                <div>
+                  <h4 className="font-sans text-[13px] text-white font-medium">Ask the stewards assistant</h4>
+                  <p className="font-sans text-[12px] text-white/45 mt-1">Ask a question about the FIA regulations and stream an answer that cites the articles it used.</p>
+                </div>
+                <div className="text-white/25 group-hover:text-white/60 transition-colors ml-4 flex-shrink-0">→</div>
+              </div>
+            </button>
+
+            <a href="https://app.f1controlroomdocs.com" target="_blank" rel="noopener noreferrer" className="group block w-full text-left border border-white/[0.06] rounded-[6px] p-4 bg-[#111118] hover:bg-[#16161E] transition-colors duration-100 cursor-pointer">
+              <div className="flex items-center justify-between">
+                <div>
+                  <h4 className="font-sans text-[13px] text-white font-medium">Open the F1 Control Room app</h4>
+                  <p className="font-sans text-[12px] text-white/45 mt-1">See every endpoint in use: season hub, race hub, telemetry, 3D replay, chaos and stewards.</p>
+                </div>
+                <div className="text-white/25 group-hover:text-white/60 transition-colors ml-4 flex-shrink-0">↗</div>
+              </div>
+            </a>
 
             <a href="https://api.f1controlroomdocs.com/api/docs" target="_blank" rel="noopener noreferrer" className="group block w-full text-left border border-white/[0.06] rounded-[6px] p-4 bg-[#111118] hover:bg-[#16161E] transition-colors duration-100 cursor-pointer">
               <div className="flex items-center justify-between">
