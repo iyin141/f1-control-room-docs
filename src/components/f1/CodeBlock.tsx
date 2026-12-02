@@ -83,13 +83,13 @@ export function CodeBlock({ value, language = "json", rawText }: CodeBlockProps)
         className="absolute top-2.5 right-2.5 flex items-center gap-1 text-[10px] font-medium px-2 py-1 rounded-[4px] transition-colors"
         style={{
           color: copied ? "var(--method-get-fg)" : "var(--muted-foreground)",
-          background: "rgba(255,255,255,0.04)",
+          background: "rgb(236 230 218 / 0.04)",
         }}
       >
         {copied ? <Check size={11} /> : <Copy size={11} />}
         {copied ? "Copied" : "Copy"}
       </button>
-      <pre className="p-5 pr-16 text-[12px] leading-relaxed overflow-x-auto font-mono text-white whitespace-pre">
+      <pre className="p-5 pr-16 text-[12px] leading-relaxed overflow-x-auto font-mono text-text whitespace-pre">
         {language === "json" ? highlightJson(value) : text}
       </pre>
     </div>

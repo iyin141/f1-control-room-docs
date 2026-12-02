@@ -31,7 +31,7 @@ export function ResponseShapeTable({ schema }: { schema: ZodTypeAny }) {
               style={{ borderTop: "1px solid var(--border)" }}
             >
               <div
-                className="font-mono text-white truncate"
+                className="font-mono text-text truncate"
                 style={{ paddingLeft: depth * 10 }}
                 title={r.path}
               >

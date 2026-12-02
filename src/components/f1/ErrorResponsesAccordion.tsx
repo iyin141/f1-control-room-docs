@@ -41,7 +41,7 @@ export function ErrorResponsesAccordion() {
                   className="grid grid-cols-[1fr_2fr] gap-4 py-2.5 text-[12px]"
                   style={{ borderTop: "1px solid var(--border)" }}
                 >
-                  <code className="font-mono text-white">{r.status}</code>
+                  <code className="font-mono text-text">{r.status}</code>
                   <span style={{ color: "var(--muted-foreground)" }}>{r.meaning}</span>
                 </div>
               ))}

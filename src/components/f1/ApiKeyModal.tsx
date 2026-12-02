@@ -56,13 +56,13 @@ export function ApiKeyModal({
     <Dialog open={open} onOpenChange={onOpenChange}>
       {/* We use Radix Dialog so the overlay styling can just go on DialogContent if we disable default overlay, but Radix DialogOverlay needs its own class if we override it */}
       <DialogContent
-        className="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[420px] bg-[#111118] border border-white/[0.10] rounded-[12px] p-8 z-50 shadow-none"
+        className="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[420px] bg-surface border border-text/[0.10] rounded-[12px] p-8 z-50 shadow-none"
         overlayClassName="fixed inset-0 bg-black/70 backdrop-blur-sm z-50"
       >
         {step === "form" ? (
           <form onSubmit={submit}>
-            <h2 className="text-white text-[16px] font-medium mb-1">Get an API key</h2>
-            <p className="text-white/55 text-[12px] mb-6 leading-relaxed">
+            <h2 className="text-text text-[16px] font-medium mb-1">Get an API key</h2>
+            <p className="text-text/55 text-[12px] mb-6 leading-relaxed">
               Enter your email address. Your key will be sent instantly.
             </p>
             <input
@@ -72,17 +72,17 @@ export function ApiKeyModal({
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="you@example.com"
-              className="w-full bg-[#0A0A0F] border border-white/[0.12] rounded-[6px] px-3 py-2.5 text-white text-[13px] outline-none focus:border-[#E10600] transition-colors placeholder:text-white/25"
+              className="w-full bg-bg border border-text/[0.12] rounded-[6px] px-3 py-2.5 text-text text-[13px] outline-none focus:border-accent transition-colors placeholder:text-text/25"
             />
             {error && (
-              <div className="mt-4 text-[#E10600] text-[12px]">
+              <div className="mt-4 text-accent text-[12px]">
                 {error}
               </div>
             )}
             <button
               type="submit"
               disabled={loading}
-              className="w-full mt-4 bg-[#E10600] text-white text-[13px] font-medium py-2.5 rounded-[6px] hover:bg-[#c10500] transition-colors disabled:opacity-50 flex items-center justify-center gap-2"
+              className="w-full mt-4 bg-accent text-white text-[13px] font-medium py-2.5 rounded-[6px] hover:bg-[#c10500] transition-colors disabled:opacity-50 flex items-center justify-center gap-2"
             >
               {loading && <Loader2 size={14} className="animate-spin" />}
               {loading ? "Generating…" : "Generate key"}
@@ -90,23 +90,23 @@ export function ApiKeyModal({
             <button
               type="button"
               onClick={() => onOpenChange(false)}
-              className="block w-full text-center mt-3 text-[12px] text-white/35 hover:text-white/55 transition-colors cursor-pointer"
+              className="block w-full text-center mt-3 text-[12px] text-text/35 hover:text-text/55 transition-colors cursor-pointer"
             >
               Cancel
             </button>
           </form>
         ) : (
           <div>
-            <h2 className="text-white text-[14px] font-medium mb-2">
+            <h2 className="text-text text-[14px] font-medium mb-2">
               Key sent to {email}
             </h2>
-            <p className="text-white/40 text-[12px] mb-6 leading-relaxed">
+            <p className="text-text/40 text-[12px] mb-6 leading-relaxed">
               Check your inbox. Keys expire after 30 days of inactivity.
             </p>
             <button
               type="button"
               onClick={() => onOpenChange(false)}
-              className="w-full bg-white text-[#0A0A0F] text-[13px] font-medium py-2.5 rounded-[6px] hover:bg-white/90 transition-colors"
+              className="w-full bg-text text-bg text-[13px] font-medium py-2.5 rounded-[6px] hover:bg-text/90 transition-colors"
             >
               Done
             </button>

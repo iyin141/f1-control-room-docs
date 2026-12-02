@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
+import { CommandPalette, type PaletteTarget } from "@/components/f1/CommandPalette";
 import { SECTIONS } from "@/content/sections";
 import { Sidebar } from "@/components/f1/Sidebar";
 import { TopBar } from "@/components/f1/TopBar";
@@ -22,18 +23,36 @@ export const Route = createFileRoute("/")({
 function F1DocsApp() {
   const [activeId, setActiveId] = useState<string>("introduction");
   const [modalOpen, setModalOpen] = useState(false);
+  const [paletteOpen, setPaletteOpen] = useState(false);
+  const [navOpen, setNavOpen] = useState(false);
   const section = SECTIONS[activeId] ?? SECTIONS.introduction;
 
-  return (
-    <div className="flex min-h-screen bg-[#0A0A0F] text-white font-sans antialiased ml-[220px]">
-      <Sidebar activeId={activeId} onSelect={setActiveId} onGenerateKey={() => setModalOpen(true)} />
+  const select = (id: string) => {
+    setActiveId(id);
+    setNavOpen(false);
+    window.scrollTo({ top: 0 });
+  };
+  // Endpoint picked in the palette: open its section, then scroll to the endpoint once it has rendered.
+  const jump = ({ sectionId, anchor }: PaletteTarget) => {
+    select(sectionId);
+    if (anchor) requestAnimationFrame(() => requestAnimationFrame(() => document.getElementById(anchor)?.scrollIntoView({ block: "start" })));
+  };
 
-      <div className="flex flex-1 flex-col">
-        <TopBar breadcrumb={section.breadcrumb} onGenerateKey={() => setModalOpen(true)} />
+  return (
+    <div className="flex min-h-screen bg-bg text-text antialiased md:ml-[220px]">
+      <Sidebar activeId={activeId} onSelect={select} onGenerateKey={() => setModalOpen(true)} mobileOpen={navOpen} onClose={() => setNavOpen(false)} />
+
+      <div className="flex min-w-0 flex-1 flex-col">
+        <TopBar
+          breadcrumb={section.breadcrumb}
+          onGenerateKey={() => setModalOpen(true)}
+          onSearch={() => setPaletteOpen(true)}
+          onMenu={() => setNavOpen(true)}
+        />
         <div className="flex flex-1">
-          <main className="flex-1 w-full px-12 py-10">
+          <main className="w-full min-w-0 flex-1 px-4 py-8 md:px-12 md:py-10">
             {section.kind === "doc" ? (
-              <DocPage id={section.id} onSelect={setActiveId} />
+              <DocPage id={section.id} onSelect={select} />
             ) : (
               <EndpointSectionView
                 section={section}
@@ -44,6 +63,7 @@ function F1DocsApp() {
       </div>
 
       <ApiKeyModal open={modalOpen} onOpenChange={setModalOpen} />
+      <CommandPalette open={paletteOpen} onOpenChange={setPaletteOpen} onPick={jump} />
     </div>
   );
 }

@@ -41,40 +41,34 @@
   --color-brand: var(--accent); /* Alias brand to accent for requested config */
 }
 
-:root {
-  --radius: 0.625rem;
-  
-  /* Target Aesthetic Design Tokens */
-  --bg:           #0A0A0F;
-  --surface:      #111118;
-  --surface-up:   #16161E;
-  --border:       rgba(255,255,255,0.06);
-  --border-up:    rgba(255,255,255,0.10);
-  --text:         #FFFFFF;
-  --text-2:       rgba(255,255,255,0.60);
-  --text-3:       rgba(255,255,255,0.35);
-  --text-4:       rgba(255,255,255,0.20);
+/* Charcoal and warm sand, F1 red only on primary actions, links and live states (Dec 2026 revamp). Dark only. */
+:root, .dark {
+  --radius: 0.375rem;
+  --bg:           #15161A;
+  --surface:      #1C1D22;
+  --surface-up:   #25262C;
+  --border:       rgb(236 230 218 / 0.10);
+  --border-up:    rgb(236 230 218 / 0.18);
+  --text:         #ECE6DA;
+  --text-2:       rgb(236 230 218 / 0.68);
+  --text-3:       rgb(236 230 218 / 0.48);
+  --text-4:       rgb(236 230 218 / 0.30);
   --accent:       #E10600;
-  --code-bg:      #08080D;
-  --json-key:     rgba(255,255,255,0.55);
-  --json-value:   #FFFFFF;
-}
-
-.dark {
-  /* Identical to :root as the design is dark-only */
-  --bg:           #0A0A0F;
-  --surface:      #111118;
-  --surface-up:   #16161E;
-  --border:       rgba(255,255,255,0.06);
-  --border-up:    rgba(255,255,255,0.10);
-  --text:         #FFFFFF;
-  --text-2:       rgba(255,255,255,0.60);
-  --text-3:       rgba(255,255,255,0.35);
-  --text-4:       rgba(255,255,255,0.20);
-  --accent:       #E10600;
-  --code-bg:      #08080D;
-  --json-key:     rgba(255,255,255,0.55);
-  --json-value:   #FFFFFF;
+  --code-bg:      #101114;
+  --json-key:     rgb(236 230 218 / 0.60);
+  --json-value:   #ECE6DA;
+  /* Names some components read; they were never defined, which left the Try-it panel without a background. */
+  --background:         var(--surface);
+  --foreground:         var(--text);
+  --muted-foreground:   var(--text-2);
+  --brand:              var(--accent);
+  --method-get-bg:      #23332A;
+  --method-get-fg:      #9AD3A8;
+  --method-post-bg:     #3A3020;
+  --method-post-fg:     #E6C789;
+  --font-heading: "Archivo", "Arial Narrow", system-ui, sans-serif;
+  --font-body:    "Lato", system-ui, -apple-system, sans-serif;
+  --font-code:    "Spline Sans Mono", ui-monospace, Consolas, monospace;
 }
 
 @layer base {
@@ -83,14 +77,22 @@
   }
 
   body {
-    background-color: var(--color-background);
-    color: var(--color-foreground);
-    font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
-    font-feature-settings: "cv11", "ss01";
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
     -webkit-font-smoothing: antialiased;
   }
 
   code, pre, .font-mono {
-    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-family: var(--font-code);
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-heading);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--text);
+    outline-offset: 2px;
   }
 }

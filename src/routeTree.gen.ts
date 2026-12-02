@@ -12,35 +12,35 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ApiRegisterRouteImport } from './routes/api/register'
 import { Route as ApiProxySplatRouteImport } from './routes/api/proxy.$'
-import { Route as ApiF1RacesYearRouteImport } from './routes/api/f1/races.$year'
-import { Route as ApiF1DriversSearchByNameRouteImport } from './routes/api/f1/drivers.search-by-name'
-import { Route as ApiF1DriversSearchRouteImport } from './routes/api/f1/drivers.search'
-import { Route as ApiF1DriversYearRouteImport } from './routes/api/f1/drivers.$year'
-import { Route as ApiF1ConstructorsYearRouteImport } from './routes/api/f1/constructors.$year'
 import { Route as ApiF1AuthMeRouteImport } from './routes/api/f1/auth.me'
-import { Route as ApiF1RacesYearRoundRouteImport } from './routes/api/f1/races.$year.$round'
-import { Route as ApiF1DriversDriverCodeCareerRouteImport } from './routes/api/f1/drivers.$driverCode.career'
+import { Route as ApiF1ConstructorsYearRouteImport } from './routes/api/f1/constructors.$year'
+import { Route as ApiF1DriversYearRouteImport } from './routes/api/f1/drivers.$year'
+import { Route as ApiF1DriversSearchRouteImport } from './routes/api/f1/drivers.search'
+import { Route as ApiF1DriversSearchByNameRouteImport } from './routes/api/f1/drivers.search-by-name'
+import { Route as ApiF1RacesYearRouteImport } from './routes/api/f1/races.$year'
 import { Route as ApiF1DriversDriverCodeYearRouteImport } from './routes/api/f1/drivers.$driverCode.$year'
-import { Route as ApiF1RacesYearRoundSprintShootoutRouteImport } from './routes/api/f1/races.$year.$round.sprint-shootout'
-import { Route as ApiF1RacesYearRoundSprintRouteImport } from './routes/api/f1/races.$year.$round.sprint'
-import { Route as ApiF1RacesYearRoundResultsRouteImport } from './routes/api/f1/races.$year.$round.results'
+import { Route as ApiF1DriversDriverCodeCareerRouteImport } from './routes/api/f1/drivers.$driverCode.career'
+import { Route as ApiF1RacesYearRoundRouteImport } from './routes/api/f1/races.$year.$round'
 import { Route as ApiF1RacesYearRoundQualifyingRouteImport } from './routes/api/f1/races.$year.$round.qualifying'
-import { Route as ApiF1UnifiedRacesYearRoundWeatherRouteImport } from './routes/api/f1/unified.races.$year.$round.weather'
-import { Route as ApiF1UnifiedRacesYearRoundTrackStatusRouteImport } from './routes/api/f1/unified.races.$year.$round.track-status'
-import { Route as ApiF1UnifiedRacesYearRoundPositionsRouteImport } from './routes/api/f1/unified.races.$year.$round.positions'
-import { Route as ApiF1UnifiedRacesYearRoundPitStopsRouteImport } from './routes/api/f1/unified.races.$year.$round.pit-stops'
-import { Route as ApiF1UnifiedRacesYearRoundIncidentsRouteImport } from './routes/api/f1/unified.races.$year.$round.incidents'
-import { Route as ApiF1UnifiedRacesYearRoundFullSessionRouteImport } from './routes/api/f1/unified.races.$year.$round.full-session'
-import { Route as ApiF1UnifiedRacesYearRoundDrsRouteImport } from './routes/api/f1/unified.races.$year.$round.drs'
-import { Route as ApiF1RacesYearRoundPracticeSessionRouteImport } from './routes/api/f1/races.$year.$round.practice.$session'
-import { Route as ApiF1AnalysisRacesYearRoundTyreStrategyRouteImport } from './routes/api/f1/analysis.races.$year.$round.tyre-strategy'
-import { Route as ApiF1AnalysisRacesYearRoundTelemetryRouteImport } from './routes/api/f1/analysis.races.$year.$round.telemetry'
-import { Route as ApiF1AnalysisRacesYearRoundStintsRouteImport } from './routes/api/f1/analysis.races.$year.$round.stints'
-import { Route as ApiF1AnalysisRacesYearRoundSectorAnalysisRouteImport } from './routes/api/f1/analysis.races.$year.$round.sector-analysis'
-import { Route as ApiF1AnalysisRacesYearRoundPaceRouteImport } from './routes/api/f1/analysis.races.$year.$round.pace'
+import { Route as ApiF1RacesYearRoundResultsRouteImport } from './routes/api/f1/races.$year.$round.results'
+import { Route as ApiF1RacesYearRoundSprintRouteImport } from './routes/api/f1/races.$year.$round.sprint'
+import { Route as ApiF1RacesYearRoundSprintShootoutRouteImport } from './routes/api/f1/races.$year.$round.sprint-shootout'
 import { Route as ApiF1AnalysisRacesYearRoundLapsRouteImport } from './routes/api/f1/analysis.races.$year.$round.laps'
-import { Route as ApiF1AnalysisRacesYearRoundTelemetrySummaryRouteImport } from './routes/api/f1/analysis.races.$year.$round.telemetry.summary'
+import { Route as ApiF1AnalysisRacesYearRoundPaceRouteImport } from './routes/api/f1/analysis.races.$year.$round.pace'
+import { Route as ApiF1AnalysisRacesYearRoundSectorAnalysisRouteImport } from './routes/api/f1/analysis.races.$year.$round.sector-analysis'
+import { Route as ApiF1AnalysisRacesYearRoundStintsRouteImport } from './routes/api/f1/analysis.races.$year.$round.stints'
+import { Route as ApiF1AnalysisRacesYearRoundTelemetryRouteImport } from './routes/api/f1/analysis.races.$year.$round.telemetry'
+import { Route as ApiF1AnalysisRacesYearRoundTyreStrategyRouteImport } from './routes/api/f1/analysis.races.$year.$round.tyre-strategy'
+import { Route as ApiF1RacesYearRoundPracticeSessionRouteImport } from './routes/api/f1/races.$year.$round.practice.$session'
+import { Route as ApiF1UnifiedRacesYearRoundDrsRouteImport } from './routes/api/f1/unified.races.$year.$round.drs'
+import { Route as ApiF1UnifiedRacesYearRoundFullSessionRouteImport } from './routes/api/f1/unified.races.$year.$round.full-session'
+import { Route as ApiF1UnifiedRacesYearRoundIncidentsRouteImport } from './routes/api/f1/unified.races.$year.$round.incidents'
+import { Route as ApiF1UnifiedRacesYearRoundPitStopsRouteImport } from './routes/api/f1/unified.races.$year.$round.pit-stops'
+import { Route as ApiF1UnifiedRacesYearRoundPositionsRouteImport } from './routes/api/f1/unified.races.$year.$round.positions'
+import { Route as ApiF1UnifiedRacesYearRoundTrackStatusRouteImport } from './routes/api/f1/unified.races.$year.$round.track-status'
+import { Route as ApiF1UnifiedRacesYearRoundWeatherRouteImport } from './routes/api/f1/unified.races.$year.$round.weather'
 import { Route as ApiF1AnalysisRacesYearRoundTelemetryOverlayRouteImport } from './routes/api/f1/analysis.races.$year.$round.telemetry.overlay'
+import { Route as ApiF1AnalysisRacesYearRoundTelemetrySummaryRouteImport } from './routes/api/f1/analysis.races.$year.$round.telemetry.summary'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -57,9 +57,24 @@ const ApiProxySplatRoute = ApiProxySplatRouteImport.update({
   path: '/api/proxy/$',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ApiF1RacesYearRoute = ApiF1RacesYearRouteImport.update({
-  id: '/api/f1/races/$year',
-  path: '/api/f1/races/$year',
+const ApiF1AuthMeRoute = ApiF1AuthMeRouteImport.update({
+  id: '/api/f1/auth/me',
+  path: '/api/f1/auth/me',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiF1ConstructorsYearRoute = ApiF1ConstructorsYearRouteImport.update({
+  id: '/api/f1/constructors/$year',
+  path: '/api/f1/constructors/$year',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiF1DriversYearRoute = ApiF1DriversYearRouteImport.update({
+  id: '/api/f1/drivers/$year',
+  path: '/api/f1/drivers/$year',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiF1DriversSearchRoute = ApiF1DriversSearchRouteImport.update({
+  id: '/api/f1/drivers/search',
+  path: '/api/f1/drivers/search',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiF1DriversSearchByNameRoute =
@@ -68,53 +83,32 @@ const ApiF1DriversSearchByNameRoute =
     path: '/api/f1/drivers/search-by-name',
     getParentRoute: () => rootRouteImport,
   } as any)
-const ApiF1DriversSearchRoute = ApiF1DriversSearchRouteImport.update({
-  id: '/api/f1/drivers/search',
-  path: '/api/f1/drivers/search',
+const ApiF1RacesYearRoute = ApiF1RacesYearRouteImport.update({
+  id: '/api/f1/races/$year',
+  path: '/api/f1/races/$year',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ApiF1DriversYearRoute = ApiF1DriversYearRouteImport.update({
-  id: '/api/f1/drivers/$year',
-  path: '/api/f1/drivers/$year',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiF1ConstructorsYearRoute = ApiF1ConstructorsYearRouteImport.update({
-  id: '/api/f1/constructors/$year',
-  path: '/api/f1/constructors/$year',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiF1AuthMeRoute = ApiF1AuthMeRouteImport.update({
-  id: '/api/f1/auth/me',
-  path: '/api/f1/auth/me',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiF1RacesYearRoundRoute = ApiF1RacesYearRoundRouteImport.update({
-  id: '/$round',
-  path: '/$round',
-  getParentRoute: () => ApiF1RacesYearRoute,
-} as any)
-const ApiF1DriversDriverCodeCareerRoute =
-  ApiF1DriversDriverCodeCareerRouteImport.update({
-    id: '/api/f1/drivers/$driverCode/career',
-    path: '/api/f1/drivers/$driverCode/career',
-    getParentRoute: () => rootRouteImport,
-  } as any)
 const ApiF1DriversDriverCodeYearRoute =
   ApiF1DriversDriverCodeYearRouteImport.update({
     id: '/api/f1/drivers/$driverCode/$year',
     path: '/api/f1/drivers/$driverCode/$year',
     getParentRoute: () => rootRouteImport,
   } as any)
-const ApiF1RacesYearRoundSprintShootoutRoute =
-  ApiF1RacesYearRoundSprintShootoutRouteImport.update({
-    id: '/sprint-shootout',
-    path: '/sprint-shootout',
-    getParentRoute: () => ApiF1RacesYearRoundRoute,
+const ApiF1DriversDriverCodeCareerRoute =
+  ApiF1DriversDriverCodeCareerRouteImport.update({
+    id: '/api/f1/drivers/$driverCode/career',
+    path: '/api/f1/drivers/$driverCode/career',
+    getParentRoute: () => rootRouteImport,
   } as any)
-const ApiF1RacesYearRoundSprintRoute =
-  ApiF1RacesYearRoundSprintRouteImport.update({
-    id: '/sprint',
-    path: '/sprint',
+const ApiF1RacesYearRoundRoute = ApiF1RacesYearRoundRouteImport.update({
+  id: '/$round',
+  path: '/$round',
+  getParentRoute: () => ApiF1RacesYearRoute,
+} as any)
+const ApiF1RacesYearRoundQualifyingRoute =
+  ApiF1RacesYearRoundQualifyingRouteImport.update({
+    id: '/qualifying',
+    path: '/qualifying',
     getParentRoute: () => ApiF1RacesYearRoundRoute,
   } as any)
 const ApiF1RacesYearRoundResultsRoute =
@@ -123,82 +117,22 @@ const ApiF1RacesYearRoundResultsRoute =
     path: '/results',
     getParentRoute: () => ApiF1RacesYearRoundRoute,
   } as any)
-const ApiF1RacesYearRoundQualifyingRoute =
-  ApiF1RacesYearRoundQualifyingRouteImport.update({
-    id: '/qualifying',
-    path: '/qualifying',
+const ApiF1RacesYearRoundSprintRoute =
+  ApiF1RacesYearRoundSprintRouteImport.update({
+    id: '/sprint',
+    path: '/sprint',
     getParentRoute: () => ApiF1RacesYearRoundRoute,
   } as any)
-const ApiF1UnifiedRacesYearRoundWeatherRoute =
-  ApiF1UnifiedRacesYearRoundWeatherRouteImport.update({
-    id: '/api/f1/unified/races/$year/$round/weather',
-    path: '/api/f1/unified/races/$year/$round/weather',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ApiF1UnifiedRacesYearRoundTrackStatusRoute =
-  ApiF1UnifiedRacesYearRoundTrackStatusRouteImport.update({
-    id: '/api/f1/unified/races/$year/$round/track-status',
-    path: '/api/f1/unified/races/$year/$round/track-status',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ApiF1UnifiedRacesYearRoundPositionsRoute =
-  ApiF1UnifiedRacesYearRoundPositionsRouteImport.update({
-    id: '/api/f1/unified/races/$year/$round/positions',
-    path: '/api/f1/unified/races/$year/$round/positions',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ApiF1UnifiedRacesYearRoundPitStopsRoute =
-  ApiF1UnifiedRacesYearRoundPitStopsRouteImport.update({
-    id: '/api/f1/unified/races/$year/$round/pit-stops',
-    path: '/api/f1/unified/races/$year/$round/pit-stops',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ApiF1UnifiedRacesYearRoundIncidentsRoute =
-  ApiF1UnifiedRacesYearRoundIncidentsRouteImport.update({
-    id: '/api/f1/unified/races/$year/$round/incidents',
-    path: '/api/f1/unified/races/$year/$round/incidents',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ApiF1UnifiedRacesYearRoundFullSessionRoute =
-  ApiF1UnifiedRacesYearRoundFullSessionRouteImport.update({
-    id: '/api/f1/unified/races/$year/$round/full-session',
-    path: '/api/f1/unified/races/$year/$round/full-session',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ApiF1UnifiedRacesYearRoundDrsRoute =
-  ApiF1UnifiedRacesYearRoundDrsRouteImport.update({
-    id: '/api/f1/unified/races/$year/$round/drs',
-    path: '/api/f1/unified/races/$year/$round/drs',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ApiF1RacesYearRoundPracticeSessionRoute =
-  ApiF1RacesYearRoundPracticeSessionRouteImport.update({
-    id: '/practice/$session',
-    path: '/practice/$session',
+const ApiF1RacesYearRoundSprintShootoutRoute =
+  ApiF1RacesYearRoundSprintShootoutRouteImport.update({
+    id: '/sprint-shootout',
+    path: '/sprint-shootout',
     getParentRoute: () => ApiF1RacesYearRoundRoute,
   } as any)
-const ApiF1AnalysisRacesYearRoundTyreStrategyRoute =
-  ApiF1AnalysisRacesYearRoundTyreStrategyRouteImport.update({
-    id: '/api/f1/analysis/races/$year/$round/tyre-strategy',
-    path: '/api/f1/analysis/races/$year/$round/tyre-strategy',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ApiF1AnalysisRacesYearRoundTelemetryRoute =
-  ApiF1AnalysisRacesYearRoundTelemetryRouteImport.update({
-    id: '/api/f1/analysis/races/$year/$round/telemetry',
-    path: '/api/f1/analysis/races/$year/$round/telemetry',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ApiF1AnalysisRacesYearRoundStintsRoute =
-  ApiF1AnalysisRacesYearRoundStintsRouteImport.update({
-    id: '/api/f1/analysis/races/$year/$round/stints',
-    path: '/api/f1/analysis/races/$year/$round/stints',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ApiF1AnalysisRacesYearRoundSectorAnalysisRoute =
-  ApiF1AnalysisRacesYearRoundSectorAnalysisRouteImport.update({
-    id: '/api/f1/analysis/races/$year/$round/sector-analysis',
-    path: '/api/f1/analysis/races/$year/$round/sector-analysis',
+const ApiF1AnalysisRacesYearRoundLapsRoute =
+  ApiF1AnalysisRacesYearRoundLapsRouteImport.update({
+    id: '/api/f1/analysis/races/$year/$round/laps',
+    path: '/api/f1/analysis/races/$year/$round/laps',
     getParentRoute: () => rootRouteImport,
   } as any)
 const ApiF1AnalysisRacesYearRoundPaceRoute =
@@ -207,22 +141,88 @@ const ApiF1AnalysisRacesYearRoundPaceRoute =
     path: '/api/f1/analysis/races/$year/$round/pace',
     getParentRoute: () => rootRouteImport,
   } as any)
-const ApiF1AnalysisRacesYearRoundLapsRoute =
-  ApiF1AnalysisRacesYearRoundLapsRouteImport.update({
-    id: '/api/f1/analysis/races/$year/$round/laps',
-    path: '/api/f1/analysis/races/$year/$round/laps',
+const ApiF1AnalysisRacesYearRoundSectorAnalysisRoute =
+  ApiF1AnalysisRacesYearRoundSectorAnalysisRouteImport.update({
+    id: '/api/f1/analysis/races/$year/$round/sector-analysis',
+    path: '/api/f1/analysis/races/$year/$round/sector-analysis',
     getParentRoute: () => rootRouteImport,
   } as any)
-const ApiF1AnalysisRacesYearRoundTelemetrySummaryRoute =
-  ApiF1AnalysisRacesYearRoundTelemetrySummaryRouteImport.update({
-    id: '/summary',
-    path: '/summary',
-    getParentRoute: () => ApiF1AnalysisRacesYearRoundTelemetryRoute,
+const ApiF1AnalysisRacesYearRoundStintsRoute =
+  ApiF1AnalysisRacesYearRoundStintsRouteImport.update({
+    id: '/api/f1/analysis/races/$year/$round/stints',
+    path: '/api/f1/analysis/races/$year/$round/stints',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApiF1AnalysisRacesYearRoundTelemetryRoute =
+  ApiF1AnalysisRacesYearRoundTelemetryRouteImport.update({
+    id: '/api/f1/analysis/races/$year/$round/telemetry',
+    path: '/api/f1/analysis/races/$year/$round/telemetry',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApiF1AnalysisRacesYearRoundTyreStrategyRoute =
+  ApiF1AnalysisRacesYearRoundTyreStrategyRouteImport.update({
+    id: '/api/f1/analysis/races/$year/$round/tyre-strategy',
+    path: '/api/f1/analysis/races/$year/$round/tyre-strategy',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApiF1RacesYearRoundPracticeSessionRoute =
+  ApiF1RacesYearRoundPracticeSessionRouteImport.update({
+    id: '/practice/$session',
+    path: '/practice/$session',
+    getParentRoute: () => ApiF1RacesYearRoundRoute,
+  } as any)
+const ApiF1UnifiedRacesYearRoundDrsRoute =
+  ApiF1UnifiedRacesYearRoundDrsRouteImport.update({
+    id: '/api/f1/unified/races/$year/$round/drs',
+    path: '/api/f1/unified/races/$year/$round/drs',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApiF1UnifiedRacesYearRoundFullSessionRoute =
+  ApiF1UnifiedRacesYearRoundFullSessionRouteImport.update({
+    id: '/api/f1/unified/races/$year/$round/full-session',
+    path: '/api/f1/unified/races/$year/$round/full-session',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApiF1UnifiedRacesYearRoundIncidentsRoute =
+  ApiF1UnifiedRacesYearRoundIncidentsRouteImport.update({
+    id: '/api/f1/unified/races/$year/$round/incidents',
+    path: '/api/f1/unified/races/$year/$round/incidents',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApiF1UnifiedRacesYearRoundPitStopsRoute =
+  ApiF1UnifiedRacesYearRoundPitStopsRouteImport.update({
+    id: '/api/f1/unified/races/$year/$round/pit-stops',
+    path: '/api/f1/unified/races/$year/$round/pit-stops',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApiF1UnifiedRacesYearRoundPositionsRoute =
+  ApiF1UnifiedRacesYearRoundPositionsRouteImport.update({
+    id: '/api/f1/unified/races/$year/$round/positions',
+    path: '/api/f1/unified/races/$year/$round/positions',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApiF1UnifiedRacesYearRoundTrackStatusRoute =
+  ApiF1UnifiedRacesYearRoundTrackStatusRouteImport.update({
+    id: '/api/f1/unified/races/$year/$round/track-status',
+    path: '/api/f1/unified/races/$year/$round/track-status',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApiF1UnifiedRacesYearRoundWeatherRoute =
+  ApiF1UnifiedRacesYearRoundWeatherRouteImport.update({
+    id: '/api/f1/unified/races/$year/$round/weather',
+    path: '/api/f1/unified/races/$year/$round/weather',
+    getParentRoute: () => rootRouteImport,
   } as any)
 const ApiF1AnalysisRacesYearRoundTelemetryOverlayRoute =
   ApiF1AnalysisRacesYearRoundTelemetryOverlayRouteImport.update({
     id: '/overlay',
     path: '/overlay',
+    getParentRoute: () => ApiF1AnalysisRacesYearRoundTelemetryRoute,
+  } as any)
+const ApiF1AnalysisRacesYearRoundTelemetrySummaryRoute =
+  ApiF1AnalysisRacesYearRoundTelemetrySummaryRouteImport.update({
+    id: '/summary',
+    path: '/summary',
     getParentRoute: () => ApiF1AnalysisRacesYearRoundTelemetryRoute,
   } as any)
 
@@ -484,32 +484,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiProxySplatRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/f1/races/$year': {
-      id: '/api/f1/races/$year'
-      path: '/api/f1/races/$year'
-      fullPath: '/api/f1/races/$year'
-      preLoaderRoute: typeof ApiF1RacesYearRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/f1/drivers/search-by-name': {
-      id: '/api/f1/drivers/search-by-name'
-      path: '/api/f1/drivers/search-by-name'
-      fullPath: '/api/f1/drivers/search-by-name'
-      preLoaderRoute: typeof ApiF1DriversSearchByNameRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/f1/drivers/search': {
-      id: '/api/f1/drivers/search'
-      path: '/api/f1/drivers/search'
-      fullPath: '/api/f1/drivers/search'
-      preLoaderRoute: typeof ApiF1DriversSearchRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/f1/drivers/$year': {
-      id: '/api/f1/drivers/$year'
-      path: '/api/f1/drivers/$year'
-      fullPath: '/api/f1/drivers/$year'
-      preLoaderRoute: typeof ApiF1DriversYearRouteImport
+    '/api/f1/auth/me': {
+      id: '/api/f1/auth/me'
+      path: '/api/f1/auth/me'
+      fullPath: '/api/f1/auth/me'
+      preLoaderRoute: typeof ApiF1AuthMeRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/f1/constructors/$year': {
@@ -519,25 +498,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiF1ConstructorsYearRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/f1/auth/me': {
-      id: '/api/f1/auth/me'
-      path: '/api/f1/auth/me'
-      fullPath: '/api/f1/auth/me'
-      preLoaderRoute: typeof ApiF1AuthMeRouteImport
+    '/api/f1/drivers/$year': {
+      id: '/api/f1/drivers/$year'
+      path: '/api/f1/drivers/$year'
+      fullPath: '/api/f1/drivers/$year'
+      preLoaderRoute: typeof ApiF1DriversYearRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/f1/races/$year/$round': {
-      id: '/api/f1/races/$year/$round'
-      path: '/$round'
-      fullPath: '/api/f1/races/$year/$round'
-      preLoaderRoute: typeof ApiF1RacesYearRoundRouteImport
-      parentRoute: typeof ApiF1RacesYearRoute
+    '/api/f1/drivers/search': {
+      id: '/api/f1/drivers/search'
+      path: '/api/f1/drivers/search'
+      fullPath: '/api/f1/drivers/search'
+      preLoaderRoute: typeof ApiF1DriversSearchRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/api/f1/drivers/$driverCode/career': {
-      id: '/api/f1/drivers/$driverCode/career'
-      path: '/api/f1/drivers/$driverCode/career'
-      fullPath: '/api/f1/drivers/$driverCode/career'
-      preLoaderRoute: typeof ApiF1DriversDriverCodeCareerRouteImport
+    '/api/f1/drivers/search-by-name': {
+      id: '/api/f1/drivers/search-by-name'
+      path: '/api/f1/drivers/search-by-name'
+      fullPath: '/api/f1/drivers/search-by-name'
+      preLoaderRoute: typeof ApiF1DriversSearchByNameRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/f1/races/$year': {
+      id: '/api/f1/races/$year'
+      path: '/api/f1/races/$year'
+      fullPath: '/api/f1/races/$year'
+      preLoaderRoute: typeof ApiF1RacesYearRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/f1/drivers/$driverCode/$year': {
@@ -547,18 +533,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiF1DriversDriverCodeYearRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/f1/races/$year/$round/sprint-shootout': {
-      id: '/api/f1/races/$year/$round/sprint-shootout'
-      path: '/sprint-shootout'
-      fullPath: '/api/f1/races/$year/$round/sprint-shootout'
-      preLoaderRoute: typeof ApiF1RacesYearRoundSprintShootoutRouteImport
-      parentRoute: typeof ApiF1RacesYearRoundRoute
+    '/api/f1/drivers/$driverCode/career': {
+      id: '/api/f1/drivers/$driverCode/career'
+      path: '/api/f1/drivers/$driverCode/career'
+      fullPath: '/api/f1/drivers/$driverCode/career'
+      preLoaderRoute: typeof ApiF1DriversDriverCodeCareerRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/api/f1/races/$year/$round/sprint': {
-      id: '/api/f1/races/$year/$round/sprint'
-      path: '/sprint'
-      fullPath: '/api/f1/races/$year/$round/sprint'
-      preLoaderRoute: typeof ApiF1RacesYearRoundSprintRouteImport
+    '/api/f1/races/$year/$round': {
+      id: '/api/f1/races/$year/$round'
+      path: '/$round'
+      fullPath: '/api/f1/races/$year/$round'
+      preLoaderRoute: typeof ApiF1RacesYearRoundRouteImport
+      parentRoute: typeof ApiF1RacesYearRoute
+    }
+    '/api/f1/races/$year/$round/qualifying': {
+      id: '/api/f1/races/$year/$round/qualifying'
+      path: '/qualifying'
+      fullPath: '/api/f1/races/$year/$round/qualifying'
+      preLoaderRoute: typeof ApiF1RacesYearRoundQualifyingRouteImport
       parentRoute: typeof ApiF1RacesYearRoundRoute
     }
     '/api/f1/races/$year/$round/results': {
@@ -568,95 +561,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiF1RacesYearRoundResultsRouteImport
       parentRoute: typeof ApiF1RacesYearRoundRoute
     }
-    '/api/f1/races/$year/$round/qualifying': {
-      id: '/api/f1/races/$year/$round/qualifying'
-      path: '/qualifying'
-      fullPath: '/api/f1/races/$year/$round/qualifying'
-      preLoaderRoute: typeof ApiF1RacesYearRoundQualifyingRouteImport
+    '/api/f1/races/$year/$round/sprint': {
+      id: '/api/f1/races/$year/$round/sprint'
+      path: '/sprint'
+      fullPath: '/api/f1/races/$year/$round/sprint'
+      preLoaderRoute: typeof ApiF1RacesYearRoundSprintRouteImport
       parentRoute: typeof ApiF1RacesYearRoundRoute
     }
-    '/api/f1/unified/races/$year/$round/weather': {
-      id: '/api/f1/unified/races/$year/$round/weather'
-      path: '/api/f1/unified/races/$year/$round/weather'
-      fullPath: '/api/f1/unified/races/$year/$round/weather'
-      preLoaderRoute: typeof ApiF1UnifiedRacesYearRoundWeatherRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/f1/unified/races/$year/$round/track-status': {
-      id: '/api/f1/unified/races/$year/$round/track-status'
-      path: '/api/f1/unified/races/$year/$round/track-status'
-      fullPath: '/api/f1/unified/races/$year/$round/track-status'
-      preLoaderRoute: typeof ApiF1UnifiedRacesYearRoundTrackStatusRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/f1/unified/races/$year/$round/positions': {
-      id: '/api/f1/unified/races/$year/$round/positions'
-      path: '/api/f1/unified/races/$year/$round/positions'
-      fullPath: '/api/f1/unified/races/$year/$round/positions'
-      preLoaderRoute: typeof ApiF1UnifiedRacesYearRoundPositionsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/f1/unified/races/$year/$round/pit-stops': {
-      id: '/api/f1/unified/races/$year/$round/pit-stops'
-      path: '/api/f1/unified/races/$year/$round/pit-stops'
-      fullPath: '/api/f1/unified/races/$year/$round/pit-stops'
-      preLoaderRoute: typeof ApiF1UnifiedRacesYearRoundPitStopsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/f1/unified/races/$year/$round/incidents': {
-      id: '/api/f1/unified/races/$year/$round/incidents'
-      path: '/api/f1/unified/races/$year/$round/incidents'
-      fullPath: '/api/f1/unified/races/$year/$round/incidents'
-      preLoaderRoute: typeof ApiF1UnifiedRacesYearRoundIncidentsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/f1/unified/races/$year/$round/full-session': {
-      id: '/api/f1/unified/races/$year/$round/full-session'
-      path: '/api/f1/unified/races/$year/$round/full-session'
-      fullPath: '/api/f1/unified/races/$year/$round/full-session'
-      preLoaderRoute: typeof ApiF1UnifiedRacesYearRoundFullSessionRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/f1/unified/races/$year/$round/drs': {
-      id: '/api/f1/unified/races/$year/$round/drs'
-      path: '/api/f1/unified/races/$year/$round/drs'
-      fullPath: '/api/f1/unified/races/$year/$round/drs'
-      preLoaderRoute: typeof ApiF1UnifiedRacesYearRoundDrsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/f1/races/$year/$round/practice/$session': {
-      id: '/api/f1/races/$year/$round/practice/$session'
-      path: '/practice/$session'
-      fullPath: '/api/f1/races/$year/$round/practice/$session'
-      preLoaderRoute: typeof ApiF1RacesYearRoundPracticeSessionRouteImport
+    '/api/f1/races/$year/$round/sprint-shootout': {
+      id: '/api/f1/races/$year/$round/sprint-shootout'
+      path: '/sprint-shootout'
+      fullPath: '/api/f1/races/$year/$round/sprint-shootout'
+      preLoaderRoute: typeof ApiF1RacesYearRoundSprintShootoutRouteImport
       parentRoute: typeof ApiF1RacesYearRoundRoute
     }
-    '/api/f1/analysis/races/$year/$round/tyre-strategy': {
-      id: '/api/f1/analysis/races/$year/$round/tyre-strategy'
-      path: '/api/f1/analysis/races/$year/$round/tyre-strategy'
-      fullPath: '/api/f1/analysis/races/$year/$round/tyre-strategy'
-      preLoaderRoute: typeof ApiF1AnalysisRacesYearRoundTyreStrategyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/f1/analysis/races/$year/$round/telemetry': {
-      id: '/api/f1/analysis/races/$year/$round/telemetry'
-      path: '/api/f1/analysis/races/$year/$round/telemetry'
-      fullPath: '/api/f1/analysis/races/$year/$round/telemetry'
-      preLoaderRoute: typeof ApiF1AnalysisRacesYearRoundTelemetryRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/f1/analysis/races/$year/$round/stints': {
-      id: '/api/f1/analysis/races/$year/$round/stints'
-      path: '/api/f1/analysis/races/$year/$round/stints'
-      fullPath: '/api/f1/analysis/races/$year/$round/stints'
-      preLoaderRoute: typeof ApiF1AnalysisRacesYearRoundStintsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/f1/analysis/races/$year/$round/sector-analysis': {
-      id: '/api/f1/analysis/races/$year/$round/sector-analysis'
-      path: '/api/f1/analysis/races/$year/$round/sector-analysis'
-      fullPath: '/api/f1/analysis/races/$year/$round/sector-analysis'
-      preLoaderRoute: typeof ApiF1AnalysisRacesYearRoundSectorAnalysisRouteImport
+    '/api/f1/analysis/races/$year/$round/laps': {
+      id: '/api/f1/analysis/races/$year/$round/laps'
+      path: '/api/f1/analysis/races/$year/$round/laps'
+      fullPath: '/api/f1/analysis/races/$year/$round/laps'
+      preLoaderRoute: typeof ApiF1AnalysisRacesYearRoundLapsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/f1/analysis/races/$year/$round/pace': {
@@ -666,25 +589,102 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiF1AnalysisRacesYearRoundPaceRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/f1/analysis/races/$year/$round/laps': {
-      id: '/api/f1/analysis/races/$year/$round/laps'
-      path: '/api/f1/analysis/races/$year/$round/laps'
-      fullPath: '/api/f1/analysis/races/$year/$round/laps'
-      preLoaderRoute: typeof ApiF1AnalysisRacesYearRoundLapsRouteImport
+    '/api/f1/analysis/races/$year/$round/sector-analysis': {
+      id: '/api/f1/analysis/races/$year/$round/sector-analysis'
+      path: '/api/f1/analysis/races/$year/$round/sector-analysis'
+      fullPath: '/api/f1/analysis/races/$year/$round/sector-analysis'
+      preLoaderRoute: typeof ApiF1AnalysisRacesYearRoundSectorAnalysisRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/f1/analysis/races/$year/$round/telemetry/summary': {
-      id: '/api/f1/analysis/races/$year/$round/telemetry/summary'
-      path: '/summary'
-      fullPath: '/api/f1/analysis/races/$year/$round/telemetry/summary'
-      preLoaderRoute: typeof ApiF1AnalysisRacesYearRoundTelemetrySummaryRouteImport
-      parentRoute: typeof ApiF1AnalysisRacesYearRoundTelemetryRoute
+    '/api/f1/analysis/races/$year/$round/stints': {
+      id: '/api/f1/analysis/races/$year/$round/stints'
+      path: '/api/f1/analysis/races/$year/$round/stints'
+      fullPath: '/api/f1/analysis/races/$year/$round/stints'
+      preLoaderRoute: typeof ApiF1AnalysisRacesYearRoundStintsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/f1/analysis/races/$year/$round/telemetry': {
+      id: '/api/f1/analysis/races/$year/$round/telemetry'
+      path: '/api/f1/analysis/races/$year/$round/telemetry'
+      fullPath: '/api/f1/analysis/races/$year/$round/telemetry'
+      preLoaderRoute: typeof ApiF1AnalysisRacesYearRoundTelemetryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/f1/analysis/races/$year/$round/tyre-strategy': {
+      id: '/api/f1/analysis/races/$year/$round/tyre-strategy'
+      path: '/api/f1/analysis/races/$year/$round/tyre-strategy'
+      fullPath: '/api/f1/analysis/races/$year/$round/tyre-strategy'
+      preLoaderRoute: typeof ApiF1AnalysisRacesYearRoundTyreStrategyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/f1/races/$year/$round/practice/$session': {
+      id: '/api/f1/races/$year/$round/practice/$session'
+      path: '/practice/$session'
+      fullPath: '/api/f1/races/$year/$round/practice/$session'
+      preLoaderRoute: typeof ApiF1RacesYearRoundPracticeSessionRouteImport
+      parentRoute: typeof ApiF1RacesYearRoundRoute
+    }
+    '/api/f1/unified/races/$year/$round/drs': {
+      id: '/api/f1/unified/races/$year/$round/drs'
+      path: '/api/f1/unified/races/$year/$round/drs'
+      fullPath: '/api/f1/unified/races/$year/$round/drs'
+      preLoaderRoute: typeof ApiF1UnifiedRacesYearRoundDrsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/f1/unified/races/$year/$round/full-session': {
+      id: '/api/f1/unified/races/$year/$round/full-session'
+      path: '/api/f1/unified/races/$year/$round/full-session'
+      fullPath: '/api/f1/unified/races/$year/$round/full-session'
+      preLoaderRoute: typeof ApiF1UnifiedRacesYearRoundFullSessionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/f1/unified/races/$year/$round/incidents': {
+      id: '/api/f1/unified/races/$year/$round/incidents'
+      path: '/api/f1/unified/races/$year/$round/incidents'
+      fullPath: '/api/f1/unified/races/$year/$round/incidents'
+      preLoaderRoute: typeof ApiF1UnifiedRacesYearRoundIncidentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/f1/unified/races/$year/$round/pit-stops': {
+      id: '/api/f1/unified/races/$year/$round/pit-stops'
+      path: '/api/f1/unified/races/$year/$round/pit-stops'
+      fullPath: '/api/f1/unified/races/$year/$round/pit-stops'
+      preLoaderRoute: typeof ApiF1UnifiedRacesYearRoundPitStopsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/f1/unified/races/$year/$round/positions': {
+      id: '/api/f1/unified/races/$year/$round/positions'
+      path: '/api/f1/unified/races/$year/$round/positions'
+      fullPath: '/api/f1/unified/races/$year/$round/positions'
+      preLoaderRoute: typeof ApiF1UnifiedRacesYearRoundPositionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/f1/unified/races/$year/$round/track-status': {
+      id: '/api/f1/unified/races/$year/$round/track-status'
+      path: '/api/f1/unified/races/$year/$round/track-status'
+      fullPath: '/api/f1/unified/races/$year/$round/track-status'
+      preLoaderRoute: typeof ApiF1UnifiedRacesYearRoundTrackStatusRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/f1/unified/races/$year/$round/weather': {
+      id: '/api/f1/unified/races/$year/$round/weather'
+      path: '/api/f1/unified/races/$year/$round/weather'
+      fullPath: '/api/f1/unified/races/$year/$round/weather'
+      preLoaderRoute: typeof ApiF1UnifiedRacesYearRoundWeatherRouteImport
+      parentRoute: typeof rootRouteImport
     }
     '/api/f1/analysis/races/$year/$round/telemetry/overlay': {
       id: '/api/f1/analysis/races/$year/$round/telemetry/overlay'
       path: '/overlay'
       fullPath: '/api/f1/analysis/races/$year/$round/telemetry/overlay'
       preLoaderRoute: typeof ApiF1AnalysisRacesYearRoundTelemetryOverlayRouteImport
+      parentRoute: typeof ApiF1AnalysisRacesYearRoundTelemetryRoute
+    }
+    '/api/f1/analysis/races/$year/$round/telemetry/summary': {
+      id: '/api/f1/analysis/races/$year/$round/telemetry/summary'
+      path: '/summary'
+      fullPath: '/api/f1/analysis/races/$year/$round/telemetry/summary'
+      preLoaderRoute: typeof ApiF1AnalysisRacesYearRoundTelemetrySummaryRouteImport
       parentRoute: typeof ApiF1AnalysisRacesYearRoundTelemetryRoute
     }
   }

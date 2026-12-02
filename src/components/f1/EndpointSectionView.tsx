@@ -10,7 +10,7 @@ export function EndpointSectionView({
   return (
     <>
       <header className="mb-8">
-        <h1 className="text-[22px] font-medium text-white">{section.title}</h1>
+        <h1 className="text-[22px] font-medium text-text">{section.title}</h1>
         <p
           className="mt-2 text-[13px] max-w-[520px] leading-relaxed"
           style={{ color: "var(--muted-foreground)" }}
@@ -23,7 +23,7 @@ export function EndpointSectionView({
         <div className="mb-8">
           <div className="mb-6">
             <Callout variant="amber">
-              <strong className="text-white">Driver code rules:</strong> Pass exactly 3 alphabetic
+              <strong className="text-text">Driver code rules:</strong> Pass exactly 3 alphabetic
               characters for FIA codes (e.g. VER, HAM, LEC) — the server will uppercase them
               automatically. Alternatively, pass a Jolpica provider string id. If an alphabetic code
               is not exactly 3 characters, the API returns a 200 with{" "}
@@ -32,15 +32,15 @@ export function EndpointSectionView({
             </Callout>
           </div>
           
-          <div className="text-[10px] uppercase tracking-[0.12em] text-white/30 font-medium mb-3">
+          <div className="text-[10px] uppercase tracking-[0.12em] text-text/30 font-medium mb-3">
             CURRENT SEASON DRIVERS
           </div>
           <table className="w-full text-[12px] text-left border-collapse">
             <thead>
               <tr>
-                <th className="font-normal text-[10px] uppercase tracking-[0.10em] text-white/30 pb-2 border-b border-white/[0.06]">Code</th>
-                <th className="font-normal text-[10px] uppercase tracking-[0.10em] text-white/30 pb-2 border-b border-white/[0.06]">Driver Name</th>
-                <th className="font-normal text-[10px] uppercase tracking-[0.10em] text-white/30 pb-2 border-b border-white/[0.06]">Constructor</th>
+                <th className="font-normal text-[10px] uppercase tracking-[0.10em] text-text/30 pb-2 border-b border-text/[0.06]">Code</th>
+                <th className="font-normal text-[10px] uppercase tracking-[0.10em] text-text/30 pb-2 border-b border-text/[0.06]">Driver Name</th>
+                <th className="font-normal text-[10px] uppercase tracking-[0.10em] text-text/30 pb-2 border-b border-text/[0.06]">Constructor</th>
               </tr>
             </thead>
             <tbody>
@@ -66,10 +66,10 @@ export function EndpointSectionView({
                 { code: "VER", name: "Max Verstappen", team: "Red Bull Racing" },
                 { code: "ZHO", name: "Zhou Guanyu", team: "Kick Sauber" },
               ].map(d => (
-                <tr key={d.code} className="border-b border-white/[0.04] align-top">
-                  <td className="py-2.5 font-mono text-white text-[12px] w-24 pr-4">{d.code}</td>
-                  <td className="py-2.5 text-white/55 text-[12px] leading-relaxed">{d.name}</td>
-                  <td className="py-2.5 text-white/40 text-[12px] leading-relaxed">{d.team}</td>
+                <tr key={d.code} className="border-b border-text/[0.04] align-top">
+                  <td className="py-2.5 font-mono text-text text-[12px] w-24 pr-4">{d.code}</td>
+                  <td className="py-2.5 text-text/55 text-[12px] leading-relaxed">{d.name}</td>
+                  <td className="py-2.5 text-text/40 text-[12px] leading-relaxed">{d.team}</td>
                 </tr>
               ))}
             </tbody>
@@ -80,7 +80,7 @@ export function EndpointSectionView({
       {section.extras === "telemetry-callout" && (
         <div className="mb-8">
           <Callout variant="amber">
-            <strong className="text-white">Performance Considerations:</strong> Requesting uncompromised data 
+            <strong className="text-text">Performance Considerations:</strong> Requesting uncompromised data 
             (e.g., all 20 drivers for all 50+ laps) will return hundreds of thousands of points and result in 
             a payload size of around 10MB to 15MB. Ensure your frontend Canvas or WebGL charting library can 
             handle these massive arrays efficiently!

@@ -26,7 +26,7 @@ export function ParamsTable({ label, params }: { label: string; params: Param[] 
             className="grid grid-cols-[1.3fr_0.7fr_0.7fr_2.5fr] gap-4 py-3 text-[12px] items-start"
             style={{ borderTop: "1px solid var(--border)" }}
           >
-            <div className="font-mono text-white">{p.name}</div>
+            <div className="font-mono text-text">{p.name}</div>
             <div className="font-mono" style={{ color: "var(--muted-foreground)" }}>
               {p.type}
             </div>
